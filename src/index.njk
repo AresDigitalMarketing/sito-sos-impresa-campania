@@ -61,7 +61,7 @@ layout: layouts/base.njk
         <span class="titolo">{{ prima.data.title }}</span>
       </a>
       <ul class="altre-notizie">
-        {%- for n in collections.notizie | primi(4) %}{% if not loop.first %}
+        {%- for n in collections.notizie | primi(5) %}{% if not loop.first %}
         <li><a href="{{ n.url }}">
           <img src="{{ n.data.image }}" alt="" loading="lazy" decoding="async">
           <span><time datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time><b>{{ n.data.title }}</b></span>
