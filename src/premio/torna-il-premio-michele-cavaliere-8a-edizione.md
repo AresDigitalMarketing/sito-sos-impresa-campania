@@ -24,7 +24,7 @@ Sacerdote dell’Arcidiocesi di Sorrento-Castellammare di Stabia, per il lungo s
 
 ### a Vincenzo Iurillo
 
-Giornalista, per il rigore delle sue inchieste e per il valore civile di un lavoro che aiuta i cittadini a conoscere ciò che accade nel proprio territorio. Con i suoi articoli e con il libro sul sistema degli appalti nella penisola sorrentina ha dato voce a chi ha avuto il coraggio di opporsi alla corruzione, ricordando quanto il diritto di sapere conti per la libertà di una comunità;
+Giornalista, per il rigore delle sue inchieste e per il valore civile di un lavoro che aiuta i cittadini a conoscere ciò che accade nel proprio territorio. Con i suoi articoli e con il libro *Il «sistema Sorrento»*, dedicato agli appalti pubblici nella penisola sorrentina, ha dato voce a chi ha avuto il coraggio di opporsi alla corruzione, ricordando quanto il diritto di sapere conti per la libertà di una comunità;
 
 ### al Maggiore Giuseppe De Lisa
 
