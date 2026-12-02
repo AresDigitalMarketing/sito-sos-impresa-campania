@@ -8,7 +8,7 @@ locandina: /uploads/premio/locandina-8a-edizione.webp
 excerpt: A Castellammare di Stabia due appuntamenti dedicati a personalità distintesi nel dare valore alla cultura della legalità.
 ---
 
-Si è svolta il 26 novembre, presso il Circolo Intercomunale della Legalità di Castellammare di Stabia, l’8ª edizione del Premio “Michele Cavaliere”, promossa con il patrocinio della Città di Castellammare di Stabia insieme a SOS Impresa e Rete per la Legalità.
+Per la prima volta, l’8ª edizione del Premio “Michele Cavaliere”, promossa con il patrocinio della Città di Castellammare di Stabia insieme a SOS Impresa e Rete per la Legalità, si è articolata in due appuntamenti: giovedì 26 novembre, presso il Circolo Intercomunale della Legalità di Castellammare di Stabia, sono stati premiati Aldo Policastro, don Michele Di Martino e Vincenzo Iurillo; sabato 28 novembre, nella sede della Compagnia dei Carabinieri di Castellammare di Stabia, il riconoscimento è stato consegnato al Maggiore Giuseppe De Lisa.
 
 La manifestazione rinnova la memoria di **Michele Cavaliere**, vittima della camorra, e premia quanti, nei rispettivi ambiti, si impegnano nella diffusione della cultura della legalità e nella lotta al racket, all’usura e alla corruzione. La giuria è presieduta da **Raffaele Cavaliere**.
 
