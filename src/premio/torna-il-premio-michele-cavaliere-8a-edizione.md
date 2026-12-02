@@ -1,11 +1,11 @@
 ---
-title: 'Legalità e coraggio civile: consegnati i riconoscimenti dell’8ª edizione del Premio “Michele Cavaliere”'
+title: 'Torna il Premio "Michele Cavaliere": svelati i nomi dei premiati dell’8ª edizione'
 edizione: 8ª edizione
 solo_anteprima: false
 date: 2026-11-26
 image: /uploads/premio/premio-8a-edizione.webp
 locandina: /uploads/premio/locandina-8a-edizione.webp
-excerpt: Al Circolo della Legalità di Castellammare di Stabia l’ottava edizione del Premio, con quattro riconoscimenti a magistratura, Chiesa, giornalismo e Arma dei Carabinieri.
+excerpt: A Castellammare di Stabia due appuntamenti dedicati a personalità distintesi nel dare valore alla cultura della legalità.
 ---
 
 Si è svolta il 26 novembre, presso il Circolo Intercomunale della Legalità di Castellammare di Stabia, l’8ª edizione del Premio “Michele Cavaliere”, promossa con il patrocinio della Città di Castellammare di Stabia insieme a SOS Impresa e Rete per la Legalità.
