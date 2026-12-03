@@ -30,7 +30,7 @@ Colonnello dei Carabinieri, per il servizio reso allo Stato con competenza, dete
 
 Giornalista italiana e vaticanista della Rai, per un giornalismo fondato sulla verità, sull’etica professionale e sulla responsabilità dell’informazione come presidio di democrazia e legalità;
 
-### a Suor Maria Cristina Gola
+### a suor Maria Cristina Gola
 
 Insieme alle Suore Francescane Alcantarine, per la dedizione instancabile a favore delle persone più fragili, in particolare donne e famiglie in difficoltà, rappresentando un esempio concreto di solidarietà, coraggio e dignità;
 
