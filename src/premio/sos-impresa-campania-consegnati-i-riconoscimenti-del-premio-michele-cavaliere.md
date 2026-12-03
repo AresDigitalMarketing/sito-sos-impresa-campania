@@ -16,7 +16,7 @@ All’evento hanno partecipato il presidente di SOS Impresa – Rete per la Lega
 
 Di seguito i premiati e le motivazioni che hanno portato all’assegnazione del Premio:
 
-### a Don Mimmo Battaglia
+### a don Mimmo Battaglia
 
 Figlio del Sud e del Meridione, per la consapevolezza che “un discepolo di Gesù non arretra di un millimetro dinanzi al bene, ripudia l’omertà e l’indifferenza, è sempre pronto a denunciare il malaffare, la cultura camorristica e ogni forma di corruzione”; per la “parresia” nell’annunciare il “Vangelo della giustizia e della libertà” in ogni contesto attraverso i segni della “custodia vicendevole, che narrano della cura dei più fragili”; per la profonda convinzione pedagogica, in questo tempo di emergenza educativa, che la testimonianza di altari viventi, discreti e significativi, consenta di parlare sempre più con i segni della legalità, della solidarietà concreta, del camminare insieme;
 
