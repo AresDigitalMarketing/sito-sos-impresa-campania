@@ -22,7 +22,7 @@ Da componente della Direzione Distrettuale Antimafia di Napoli a componente, dal
 
 Per il suo coraggioso impegno nella lotta alla mafia e alla corruzione, da presidente del Parco dei Nebrodi ha introdotto nella gestione dei beni comuni i più avanzati e moderni argini all’infiltrazione mafiosa attraverso il protocollo della legalità, che oggi porta il suo nome. Il vile attentato mafioso del maggio 2016 non ha fermato la sua determinazione, ma anzi ne ha rafforzato l’impegno;
 
-### a Don Ciro Cozzolino
+### a don Ciro Cozzolino
 
 Per il suo incessante impegno nell’indicare la strada per liberare i commercianti e gli imprenditori dai condizionamenti mafiosi del racket e dell’usura. Il suo coraggio e la sua instancabile battaglia quotidiana, anche come referente locale di libera, per la giustizia e la legalità lo hanno reso un simbolo moderno della responsabilità del fare;
 
