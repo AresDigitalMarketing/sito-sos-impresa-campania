@@ -8,7 +8,7 @@ locandina: /uploads/premio/locandina-8a-edizione.webp
 excerpt: A Castellammare di Stabia due appuntamenti dedicati a personalità distintesi nel dare valore alla cultura della legalità.
 ---
 
-Per la prima volta, l’8ª edizione del Premio “Michele Cavaliere”, promossa con il patrocinio della Città di Castellammare di Stabia insieme a SOS Impresa e Rete per la Legalità, si è articolata in due appuntamenti: giovedì 26 novembre, presso il Circolo Intercomunale della Legalità di Castellammare di Stabia, sono stati premiati Aldo Policastro, don Michele Di Martino e Vincenzo Iurillo; sabato 28 novembre, nella sede della Compagnia dei Carabinieri di Castellammare di Stabia, il riconoscimento è stato consegnato al Maggiore Giuseppe De Lisa.
+Si è conclusa da pochi giorni l’8ª edizione del Premio “Michele Cavaliere”, promossa con il patrocinio della Città di Castellammare di Stabia insieme a SOS Impresa – Rete per la Legalità Aps, svoltasi nella consueta cornice del Circolo Intercomunale della Legalità di Castellammare di Stabia dove, per la prima volta, la cerimonia si è articolata in due appuntamenti.
 
 La manifestazione rinnova la memoria di **Michele Cavaliere**, vittima della camorra, e premia quanti, nei rispettivi ambiti, si impegnano nella diffusione della cultura della legalità e nella lotta al racket, all’usura e alla corruzione. La giuria è presieduta da **Raffaele Cavaliere**.
 
@@ -24,7 +24,7 @@ Sacerdote dell’Arcidiocesi di Sorrento-Castellammare di Stabia, per il lungo s
 
 ### a Vincenzo Iurillo
 
-Giornalista, per il rigore delle sue inchieste e per il valore civile di un lavoro che aiuta i cittadini a conoscere ciò che accade nel proprio territorio. Con i suoi articoli e con il libro *Il «sistema Sorrento»*, dedicato agli appalti pubblici nella penisola sorrentina, ha dato voce a chi ha avuto il coraggio di opporsi alla corruzione, ricordando quanto il diritto di sapere conti per la libertà di una comunità;
+Giornalista, per il rigore delle sue inchieste e per il valore civile di un lavoro che aiuta i cittadini a conoscere ciò che accade nel proprio territorio. Con i suoi articoli e con il libro _Il «sistema Sorrento»_, dedicato agli appalti pubblici nella penisola sorrentina, ha dato voce a chi ha avuto il coraggio di opporsi alla corruzione, ricordando quanto il diritto di sapere conti per la libertà di una comunità;
 
 ### al Maggiore Giuseppe De Lisa
 
