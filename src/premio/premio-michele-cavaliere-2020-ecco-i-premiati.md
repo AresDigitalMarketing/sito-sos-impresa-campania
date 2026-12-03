@@ -16,7 +16,7 @@ Di seguito i premiati e le motivazioni che hanno portato all’assegnazione del 
 
 Per la sua competenza, arricchita dallo straordinario impegno profuso con coraggio, fermezza e dedizione, di contribuire a rendere la legalità l’humus vitale sul quale far crescere e sviluppare il valore del bene comune, condizione necessaria per la promozione della dignità della persona umana e della convivenza sociale;
 
-### a Don Vittorio Zeccone
+### a don Vittorio Zeccone
 
 Un prete di frontiera, sempre in prima fila e fuori dagli schemi ingessati e tradizionali del proprio ruolo, ha trasformato una terribile strage di due giovani innocenti in un’occasione di riscatto per un’intera comunità, a partire proprio dalle famiglie dei due ragazzi. Ha contribuito a dar vita alla prima e più importante associazione antiracket della Regione Campania, diventando in prima persona protagonista di questo riscatto. Continua il suo instancabile impegno trasformando, con la sua numerosissima comunità, i beni confiscati alla camorra in laboratori di cambiamento e promozione umana, dove la vita vince sempre sulla morte, sia fisica che spirituale;
 
