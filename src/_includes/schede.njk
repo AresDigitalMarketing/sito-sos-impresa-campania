@@ -40,7 +40,7 @@
 {%- macro documenti(elenco) -%}
 <ul class="elenco-doc">
 {%- for d in elenco %}
-  <li><a href="{{ d.data.file }}" target="_blank" rel="noopener">
+  <li><a href="{{ d | docUrl }}" target="_blank" rel="noopener">
     <span class="tipo">{{ d.data.file | estensione }}</span>
     <span class="titolo">{{ d.data.title }}</span>
     {%- if d.data.mostra_data %}<span class="data">{{ d.date | dataIt }}</span>{% endif %}

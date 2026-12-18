@@ -1,0 +1,9 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Indirizzi personalizzati dei documenti (campo «Indirizzo» nel pannello /admin)
+{%- for d in collections.documenti %}{% if d.data.indirizzo %}
+{{ d | docUrl }}  {{ d.data.file }}  200{% endif %}{% endfor %}
+
+{% include "redirects-fissi.txt" %}

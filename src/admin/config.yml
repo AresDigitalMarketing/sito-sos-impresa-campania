@@ -147,6 +147,12 @@ collections:
         options: ["Associazione", "Convenzione Antiracket", "Patto Antiracket", "Legislazione", "Pubblicazioni", "Osservatorio Antiusura", "Relazioni Comitato Solidarietà"]
         hint: "Il documento compare in fondo alla pagina scelta («Associazione» è la pagina Chi siamo)."
       - { label: File, name: file, widget: file }
+      - label: Indirizzo del file (facoltativo)
+        name: indirizzo
+        widget: string
+        required: false
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Solo lettere minuscole, numeri e trattini, senza spazi (es. report-regionale-2025-2026)"]
+        hint: "Scegli come appare l'indirizzo del file sul sito. Esempio: scrivendo report-regionale-2025-2026 il PDF sarà su www.sosimpresacampania.it/documenti/report-regionale-2025-2026.pdf. Lascia vuoto per usare il nome del file caricato. Il vecchio indirizzo continua a funzionare."
       - { label: Mostra la data accanto al titolo, name: mostra_data, widget: boolean, default: false, required: false }
 
   - name: pagine

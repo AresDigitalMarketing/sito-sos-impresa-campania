@@ -19,7 +19,6 @@ export default function (eleventyConfig) {
   // I file del vecchio sito restano agli stessi indirizzi: i link già in giro continuano a funzionare
   eleventyConfig.addPassthroughCopy({ "src/wp-content": "wp-content" });
   eleventyConfig.addPassthroughCopy({ "src/admin": "admin" });
-  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
   eleventyConfig.addPassthroughCopy({
     "node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2":
@@ -45,6 +44,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("dataIt", (d) => (d ? fmtData.format(new Date(d)) : ""));
   eleventyConfig.addFilter("dataIso", (d) => (d ? new Date(d).toISOString().slice(0, 10) : ""));
   eleventyConfig.addFilter("primi", (arr, n) => (arr || []).slice(0, n));
+  // Indirizzo pubblico di un documento: quello personalizzato dal pannello, se c'è
+  const docUrl = (d) => {
+    const f = (d && d.data && d.data.file) || "";
+    const ind = d && d.data && d.data.indirizzo;
+    if (!ind) return f;
+    const ext = (f.match(/\.([a-z0-9]+)(?:$|\?)/i) || [, "pdf"])[1].toLowerCase();
+    return `/documenti/${String(ind).trim()}.${ext}`;
+  };
+  eleventyConfig.addFilter("docUrl", docUrl);
+  // Dato l'indirizzo di un file, restituisce quello personalizzato del documento corrispondente
+  eleventyConfig.addFilter("linkFile", (file, docs) => {
+    const d = (docs || []).find((x) => x.data.file === file);
+    return d ? docUrl(d) : file;
+  });
   eleventyConfig.addFilter("perCategoria", (arr, cat) =>
     (arr || []).filter((x) => x.data.categoria === cat)
   );
