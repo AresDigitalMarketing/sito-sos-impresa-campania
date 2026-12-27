@@ -399,9 +399,9 @@ dialog.lightbox::backdrop { background: rgba(6, 22, 46, .94); }
 
 /* Home: apertura alta quanto la fascia Convenzione/Patto, foto orizzontale */
 .apertura-alta { min-height: 0; }
-.apertura-alta .apertura-testo { gap: 10px; padding: 31px 40px 31px max(28px, calc((100vw - var(--larghezza)) / 2 + 28px)); }
+.apertura-alta .apertura-testo { gap: 14px; padding: 58px 40px 58px max(28px, calc((100vw - var(--larghezza)) / 2 + 28px)); }
 .apertura-alta .apertura-foto img { object-position: 62% 30%; }
-.apertura-alta .pulsanti { margin-top: 4px; }
+.apertura-alta .pulsanti { margin-top: 8px; }
 @media (max-width: 900px) {
   .apertura-alta .apertura-testo { padding: 44px 28px; }
   .apertura-alta .apertura-foto { aspect-ratio: 16 / 9; }
@@ -410,6 +410,10 @@ dialog.lightbox::backdrop { background: rgba(6, 22, 46, .94); }
 @media (min-width: 901px) {
   .apertura-alta h1 { font-size: clamp(38px, 3.75vw, 54px); line-height: .98; text-wrap: wrap; }
   .apertura-alta p.intro { font-size: 19px; max-width: none; }
+  /* fascia Convenzione/Patto più bassa: le due sezioni insieme restano alte come prima */
+  .adesione { padding-block: 36px; gap: 8px; }
+  .adesione strong { font-size: clamp(32px, 3.6vw, 48px); }
+  .adesione span { font-size: 18px; }
 }
 
 /* Premio: anteprime con la locandina dell'edizione, mostrata intera */
