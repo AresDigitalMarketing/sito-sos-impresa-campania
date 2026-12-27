@@ -31,24 +31,9 @@ layout: layouts/base.njk
   </a>
 </section>
 
-<section class="sezione" aria-labelledby="cosa">
-  <div class="contenitore colonne-cosa">
-    <div class="cosa-testa">
-      <h2 id="cosa">Cosa facciamo</h2>
-      <p>Tutti i nostri servizi di accompagnamento sono gratuiti e riservati.</p>
-      <a class="freccia" href="/chi-siamo/">Chi siamo →</a>
-    </div>
-    <ol class="elenco-cosa">
-      {%- for a in home.attivita %}
-      <li><h3>{{ a.titolo }}</h3><p>{{ a.testo }}</p></li>
-      {%- endfor %}
-    </ol>
-  </div>
-</section>
-
 {%- if collections.notizie.length %}
 {%- set prima = collections.notizie[0] %}
-<section class="sezione con-filo" aria-labelledby="notizie">
+<section class="sezione" aria-labelledby="notizie">
   <div class="contenitore">
     <div class="sezione-testa">
       <h2 id="notizie">Notizie</h2>
@@ -72,6 +57,21 @@ layout: layouts/base.njk
   </div>
 </section>
 {%- endif %}
+
+<section class="sezione con-filo" aria-labelledby="cosa">
+  <div class="contenitore colonne-cosa">
+    <div class="cosa-testa">
+      <h2 id="cosa">Cosa facciamo</h2>
+      <p>Tutti i nostri servizi di accompagnamento sono gratuiti e riservati.</p>
+      <a class="freccia" href="/chi-siamo/">Chi siamo →</a>
+    </div>
+    <ol class="elenco-cosa">
+      {%- for a in home.attivita %}
+      <li><h3>{{ a.titolo }}</h3><p>{{ a.testo }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
 
 {%- if collections.comunicati.length %}
 <section class="sezione con-filo" aria-labelledby="comunicati">
