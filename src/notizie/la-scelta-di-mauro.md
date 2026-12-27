@@ -2,7 +2,7 @@
 title: '“La scelta di Mauro contro il racket”: SOS Impresa presenta il suo nuovo fumetto antiracket'
 titolo_righe: ''
 date: 2026-04-20
-immagine_home: /uploads/notizie/la-scelta-di-mauro-home.webp
+immagine_home: /uploads/notizie/la-scelta-di-mauro-home.webp?v=2
 image: /wp-content/uploads/2026/04/PHOTO-2026-04-27-22-58-43.jpg
 image_alt: Una vignetta del fumetto antiracket
 excerpt: Il racconto illustrato trae origine da una storia vera di liberazione dal ricatto estorsivo della camorra.
