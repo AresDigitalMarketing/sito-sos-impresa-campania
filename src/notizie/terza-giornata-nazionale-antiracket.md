@@ -2,7 +2,7 @@
 title: 3ª Giornata Nazionale Antiracket promossa da SOS Impresa – Rete per la Legalità
 titolo_righe: ''
 date: 2025-12-31
-image: /wp-content/uploads/2025/12/Libero-Grassi.jpg
+image: /uploads/notizie/libero-grassi-giornata-antiracket.webp
 image_alt: Libero Grassi
 excerpt: Il 10 gennaio si celebrerà l'anniversario della nascita del movimento antiracket su tutto il territorio nazionale.
 video: ''
