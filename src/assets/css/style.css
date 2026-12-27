@@ -397,16 +397,19 @@ dialog.lightbox::backdrop { background: rgba(6, 22, 46, .94); }
   .logo-sul-titolo p { grid-column: 1 / -1; }
 }
 
-/* Home: foto di apertura verticale, spazio più alto per far vedere anche il cartello */
-.apertura-alta { min-height: 700px; }
-.apertura-alta .apertura-foto img { object-position: 50% 8%; }
-@media (max-width: 860px) {
-  .apertura-alta { min-height: 0; }
-  .apertura-alta .apertura-foto { aspect-ratio: 1 / 1; }
+/* Home: apertura alta quanto la fascia Convenzione/Patto, foto orizzontale */
+.apertura-alta { min-height: 0; }
+@media (min-width: 901px) { .apertura-alta { min-height: 413px; } }
+.apertura-alta .apertura-testo { gap: 12px; padding: 60px 40px 60px max(28px, calc((100vw - var(--larghezza)) / 2 + 28px)); }
+.apertura-alta .apertura-foto img { object-position: 62% 30%; }
+.apertura-alta .pulsanti { margin-top: 10px; }
+@media (max-width: 900px) {
+  .apertura-alta .apertura-testo { padding: 44px 28px; }
+  .apertura-alta .apertura-foto { aspect-ratio: 16 / 9; }
 }
-@media (min-width: 861px) {
-  .apertura-alta h1 { font-size: clamp(46px, 5.2vw, 71px); }
-  .apertura-alta p.intro { font-size: clamp(21px, 1.8vw, 25px); max-width: 600px; text-wrap: balance; }
+@media (min-width: 901px) {
+  .apertura-alta h1 { font-size: clamp(32px, 3.1vw, 45px); }
+  .apertura-alta p.intro { font-size: 19px; max-width: none; }
 }
 
 /* Premio: anteprime con la locandina dell'edizione, mostrata intera */
