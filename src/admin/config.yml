@@ -57,6 +57,7 @@ collections:
       - { label: Data, name: date, widget: datetime, time_format: false, format: YYYY-MM-DD }
       - { label: Foto principale, name: image, widget: image, required: false }
       - { label: Descrizione della foto, name: image_alt, widget: string, required: false, hint: "Breve descrizione, utile a chi non vede l’immagine (es. «Il presidente durante l’assemblea»)" }
+      - { label: "Foto per il carosello della Home (facoltativa)", name: immagine_home, widget: image, required: false, hint: "Solo se la foto principale è piccola o verticale: questa viene usata al suo posto nel carosello in Home, a tutta larghezza (meglio orizzontale, almeno 2000 pixel di larghezza)." }
       - { label: Sommario, name: excerpt, widget: text, required: false, hint: "Una o due frasi: compaiono nell’anteprima e su Facebook." }
       - { label: Testo, name: body, widget: markdown }
       - { label: Video YouTube (facoltativo), name: video, widget: string, required: false, hint: "Incolla il link del video su YouTube (es. https://www.youtube.com/watch?v=…): comparirà in fondo al testo." }

@@ -11,7 +11,7 @@ layout: layouts/base.njk
   <div class="vetrina-binario">
     {%- for n in ultime %}
     <article class="vetrina-slide{% if loop.first %} attiva{% endif %}" aria-roledescription="slide" aria-label="{{ loop.index }} di {{ loop.length }}"{% if not loop.first %} aria-hidden="true" inert{% endif %}>
-      <img src="{{ n.data.image }}" alt="{{ n.data.image_alt or '' }}"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
+      <img src="{{ n.data.immagine_home or n.data.image }}" alt="{{ n.data.image_alt or '' }}"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
       <div class="vetrina-pannello">
         <time datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time>
         <h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>
