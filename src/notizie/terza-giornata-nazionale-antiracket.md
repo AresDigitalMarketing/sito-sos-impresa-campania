@@ -4,6 +4,7 @@ titolo_righe: ''
 date: 2025-12-31
 image: /uploads/notizie/libero-grassi-giornata-antiracket.webp
 image_alt: Libero Grassi
+posizione_foto: 50% 12%
 excerpt: Il 10 gennaio si celebrerà l'anniversario della nascita del movimento antiracket su tutto il territorio nazionale.
 video: ''
 galleria: []
