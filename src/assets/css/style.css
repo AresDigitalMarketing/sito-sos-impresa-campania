@@ -400,7 +400,7 @@ dialog.lightbox::backdrop { background: rgba(6, 22, 46, .94); }
 /* Home: apertura alta quanto la fascia Convenzione/Patto, foto orizzontale */
 .apertura-alta { min-height: 0; }
 .apertura-alta .apertura-testo { gap: 14px; padding: 58px 40px 58px max(28px, calc((100vw - var(--larghezza)) / 2 + 28px)); }
-.apertura-alta .apertura-foto img { object-position: 62% 30%; }
+.apertura-alta .apertura-foto img { object-position: 50% 30%; }
 .apertura-alta .pulsanti { margin-top: 8px; }
 @media (max-width: 900px) {
   .apertura-alta .apertura-testo { padding: 44px 28px; }
