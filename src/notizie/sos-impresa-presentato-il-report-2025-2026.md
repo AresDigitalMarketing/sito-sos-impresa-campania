@@ -11,7 +11,7 @@ galleria: []
 posizione_foto: 50% 8%
 ---
 
-Napoli, 18 dicembre 2026 – Si è svolto questa mattina, presso la sede regionale di Confesercenti Campania in via Toledo 148, che ospita anche la sede di SOS Impresa, l’incontro con la stampa e con le autorità civili e militari promosso dall’associazione antiracket SOS Impresa – Rete per la Legalità, nel corso del quale è stato presentato il report delle attività del biennio 2025-2026.
+Si è svolto questa mattina, presso la sede regionale di Confesercenti Campania in via Toledo 148, che ospita anche la sede di SOS Impresa, l’incontro con la stampa e con le autorità civili e militari promosso dall’associazione antiracket SOS Impresa – Rete per la Legalità Aps, nel corso del quale è stato presentato il report delle attività del biennio 2025-2026.
 
 Hanno preso parte all’incontro il generale di Corpo d’Armata Rosario Castello, comandante interregionale dei Carabinieri, il presidente del Consiglio regionale della Campania Massimiliano Manfredi, l’assessore alla legalità del Comune di Napoli Antonio De Iesu e le rappresentanze della Polizia di Stato e della Guardia di Finanza.
 
