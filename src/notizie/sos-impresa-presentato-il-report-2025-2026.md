@@ -2,6 +2,7 @@
 title: 'Presentato il report 2025-2026: oltre 9 milioni di visualizzazioni per la prima campagna social'
 titolo_righe: ''
 date: 2026-12-18
+indirizzo: presentazione-report-2025-2026
 image: /uploads/notizie/presentazione-report-2025-2026.webp
 image_alt: I partecipanti alla presentazione del report 2025-2026
 immagine_home: ''
