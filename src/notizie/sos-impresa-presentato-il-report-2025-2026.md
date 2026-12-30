@@ -5,7 +5,7 @@ date: 2026-12-18
 image: /uploads/notizie/presentazione-report-2025-2026.webp
 image_alt: I partecipanti alla presentazione del report 2025-2026
 immagine_home: ''
-excerpt: 'Il generale c.a. Rosario Castello e l’assessore Antonio De Iesu rinnovano il sostegno al movimento antiracket. Massimiliano Manfredi: nuovo commissario regionale e Giornata regionale antiracket il 10 gennaio.'
+excerpt: Il generale Rosario Castello e l’assessore Antonio De Iesu rinnovano il sostegno al movimento antiracket.
 video: ''
 galleria: []
 posizione_foto: 50% 8%
