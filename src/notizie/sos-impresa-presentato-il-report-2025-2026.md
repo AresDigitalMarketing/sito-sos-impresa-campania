@@ -29,7 +29,7 @@ Molto partecipato e sentito l’intervento del generale Castello, che ha ribadit
 
 Parole di grande riconoscimento per le associazioni antiracket sono arrivate anche da Antonio De Iesu, già questore di Napoli. L’assessore ha ricordato alcuni episodi degli anni trascorsi alla guida della Questura e il sostegno sempre assicurato alle associazioni, confermando il suo impegno a fianco di un movimento che considera di grande valore.
 
-Ha concluso i lavori il Presidente del Consiglio Regionale Massimiliano Manfredi, che ha espresso grande apprezzamento per il lavoro svolto in Campania da SOS Impresa – Rete per la Legalità Aps. Manfredi ha ricordato l’impegno già assunto per la nomina del nuovo commissario regionale antiracket e per l’istituzione della **Giornata Nazionale Antiracket** il 10 gennaio, confermando inoltre il proprio sostegno ai progetti dell’associazione, che consentono di registrare risultati così importanti.
+Ha concluso i lavori il Presidente del Consiglio Regionale Massimiliano Manfredi, che ha espresso grande apprezzamento per il lavoro svolto in Campania da SOS Impresa – Rete per la Legalità Aps. Manfredi ha ricordato l’impegno già assunto per la nomina del nuovo commissario regionale antiracket e per l’istituzione della **Giornata Regionale Antiracket** il 10 gennaio, confermando inoltre il proprio sostegno ai progetti dell’associazione, che consentono di registrare risultati così importanti.
 
 <ul class="elenco-doc">
   <li><a href="/documenti/report-regionale-2025-2026.pdf" target="_blank" rel="noopener"><span class="tipo">PDF</span><span class="titolo">Report regionale 2025-2026</span></a></li>
