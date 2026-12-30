@@ -2,6 +2,7 @@
 title: Il Premio “Michele Cavaliere” al procuratore generale Aldo Policastro
 titolo_righe: ''
 date: 2026-11-27
+indirizzo: premio-michele-cavaliere-ottava-edizione
 image: /uploads/notizie/premio-michele-cavaliere-2026-premiati-ansa.webp
 image_alt: Premiati e organizzatori dell’8ª edizione del Premio “Michele Cavaliere” a Castellammare di Stabia
 immagine_home: /uploads/notizie/premio-michele-cavaliere-2026-targa-home.webp
