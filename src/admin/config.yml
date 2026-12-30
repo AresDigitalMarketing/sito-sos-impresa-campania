@@ -55,6 +55,12 @@ collections:
       - { label: Titolo, name: title, widget: string }
       - { label: "Titolo su più righe (facoltativo)", name: titolo_righe, widget: text, required: false, hint: "Solo se vuoi andare a capo nel titolo grande della pagina: riscrivi il titolo andando a capo dove preferisci. Negli elenchi e nelle anteprime resta il titolo normale." }
       - { label: Data, name: date, widget: datetime, time_format: false, format: YYYY-MM-DD }
+      - label: "Indirizzo dell'articolo (facoltativo)"
+        name: indirizzo
+        widget: string
+        required: false
+        pattern: ['^/?[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*)*/?$', "Solo lettere minuscole, numeri, trattini e, se serve, la barra «/». Niente spazi, accenti o apostrofi."]
+        hint: "Lascia vuoto per l'indirizzo automatico (data + nome del file, es. www.sosimpresacampania.it/2026/12/18/sos-impresa-presentato-il-report-2025-2026/). Scrivendo solo parole con i trattini (es. report-2025-2026) cambia la parte finale e la data resta: …/2026/12/18/report-2025-2026/. Scrivendo un percorso con la barra (es. /report-2025-2026/) l'articolo avrà esattamente quell'indirizzo: www.sosimpresacampania.it/report-2025-2026/. Il vecchio indirizzo continua a funzionare e porta al nuovo. Due articoli non possono avere lo stesso indirizzo."
       - { label: Foto principale, name: image, widget: image, required: false }
       - { label: Descrizione della foto, name: image_alt, widget: string, required: false, hint: "Breve descrizione, utile a chi non vede l’immagine (es. «Il presidente durante l’assemblea»)" }
       - { label: "Foto per il carosello della Home (facoltativa)", name: immagine_home, widget: image, required: false, hint: "Solo se la foto principale è piccola o verticale: questa viene usata al suo posto nel carosello in Home, a tutta larghezza (meglio orizzontale, almeno 2000 pixel di larghezza)." }

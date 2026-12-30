@@ -6,4 +6,8 @@ eleventyExcludeFromCollections: true
 {%- for d in collections.documenti %}{% if d.data.indirizzo %}
 {{ d | docUrl }}  {{ d.data.file }}  200{% endif %}{% endfor %}
 
+# Notizie con un indirizzo scelto nel pannello /admin: il vecchio indirizzo porta al nuovo
+{%- for n in collections.notizie %}{% if n.data.indirizzo and n.data.indirizzo_originale != n.url %}
+{{ n.data.indirizzo_originale }}  {{ n.url }}  301{% endif %}{% endfor %}
+
 {% include "redirects-fissi.txt" %}
