@@ -2,6 +2,7 @@
 title: "Antiracket, SOS Impresa – Rete per la Legalità presenta il report 2025-2026: oltre 9 milioni di visualizzazioni per la prima campagna social"
 date: 2026-12-18
 image: /uploads/notizie/presentazione-report-2025-2026.webp
+posizione_foto: 50% 8%
 image_alt: Luigi Cuomo, il generale Rosario Castello, Anna Ferrara e gli altri partecipanti alla presentazione del report 2025-2026 nella sede di Confesercenti Campania
 excerpt: "Il generale c.a. Rosario Castello e l’assessore Antonio De Iesu rinnovano il sostegno al movimento antiracket. Massimiliano Manfredi: nuovo commissario regionale e Giornata regionale antiracket il 10 gennaio."
 video: ''
