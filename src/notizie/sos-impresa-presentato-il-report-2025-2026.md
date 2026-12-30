@@ -3,7 +3,7 @@ title: 'Presentato il report 2025-2026: oltre 9 milioni di visualizzazioni per l
 titolo_righe: ''
 date: 2026-12-18
 image: /uploads/notizie/presentazione-report-2025-2026.webp
-image_alt: Luigi Cuomo, il generale Rosario Castello, Anna Ferrara e gli altri partecipanti alla presentazione del report 2025-2026 nella sede di Confesercenti Campania
+image_alt: I partecipanti alla presentazione del report 2025-2026
 immagine_home: ''
 excerpt: 'Il generale c.a. Rosario Castello e l’assessore Antonio De Iesu rinnovano il sostegno al movimento antiracket. Massimiliano Manfredi: nuovo commissario regionale e Giornata regionale antiracket il 10 gennaio.'
 video: ''
