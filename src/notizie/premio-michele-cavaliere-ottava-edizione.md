@@ -1,5 +1,5 @@
 ---
-title: Il Premio “Michele Cavaliere” al procuratore generale Aldo Policastro
+title: Il Premio “Michele Cavaliere” al procuratore generale di Napoli Aldo Policastro
 titolo_righe: ''
 date: 2026-11-27
 indirizzo: premio-michele-cavaliere-ottava-edizione
