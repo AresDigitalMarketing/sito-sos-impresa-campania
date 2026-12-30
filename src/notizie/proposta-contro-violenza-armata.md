@@ -2,6 +2,7 @@
 title: 'Più investigazione e collaborazione per la città: la nostra proposta per fermare la violenza armata a Napoli'
 titolo_righe: ''
 date: 2026-07-02
+indirizzo: proposta-contro-violenza-armata
 image: /wp-content/uploads/2026/07/Montesanto-Stazione.jpg
 image_alt: La stazione di Montesanto a Napoli
 immagine_home: ''
